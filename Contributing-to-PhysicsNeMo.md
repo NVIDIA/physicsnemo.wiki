@@ -1,4 +1,4 @@
-Thank you for considering contributing to PhysicsNeMo. The contribution process for PhysicsNeMo is similar to most open source projects, involving a healthy amount of open discussion between the maintainers, core developers and the broader community.
+Thank you for considering contributing to PhysicsNeMo. The contribution process for PhysicsNeMo is similar to most open source projects, involving a collaborative open conversation between the core developers and the broader community.
 
 ## Table of Contents
 
