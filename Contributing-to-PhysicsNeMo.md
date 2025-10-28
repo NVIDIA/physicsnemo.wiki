@@ -49,11 +49,10 @@ While you can use any tool you want to work on a PR (including AI coding tools, 
 
 ### Familiarize yourself with the codebase
 
-  * [[Core Frontend Onboarding](https://www.google.com/search?q=https://github.com/pytorch/pytorch/wiki/Core-Frontend-Onboarding)](https://www.google.com/search?q=https://github.com/pytorch/pytorch/wiki/Core-Frontend-Onboarding)
-  * [[Codebase structure](https://github.com/pytorch/pytorch/wiki/PyTorch-Data-Flow-and-Interface-Diagram)](https://github.com/pytorch/pytorch/wiki/PyTorch-Data-Flow-and-Interface-Diagram)
-  * [[Developer docs and notes](https://www.google.com/search?q=https://github.com/pytorch/pytorch/wiki%23developer-docs-and-notes)](https://www.google.com/search?q=https://github.com/pytorch/pytorch/wiki%23developer-docs-and-notes)
-  * [[Workflow docs and notes](https://www.google.com/search?q=https://github.com/pytorch/pytorch/wiki%23workflow-docs-and-notes)](https://www.google.com/search?q=https://github.com/pytorch/pytorch/wiki%23workflow-docs-and-notes)
-
+  * [[Core Frontend Onboarding]
+  * [[Codebase structure]
+  * [[Developer docs and notes]
+  * [[Workflow docs and notes]
 ### Setup the developer environment
 
   * [[Install Prerequisites]
