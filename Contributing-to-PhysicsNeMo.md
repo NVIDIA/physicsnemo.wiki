@@ -8,7 +8,6 @@ Thank you for considering contributing to PhysicsNeMo. The contribution process 
       * Familiarize yourself with the codebase
       * Setup the developer environment
       * Submitting a change
-  * Keep up with PhysicsNeMo Developments
 
 ## All the ways to contribute
 
