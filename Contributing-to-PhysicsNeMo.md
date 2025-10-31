@@ -58,9 +58,7 @@ While you can use any tool you want to work on a PR (including AI coding tools, 
 
 ### Setup the developer environment
 
-  * [Install Prerequisites]
-  * [Fork, clone, and checkout the PhysicsNeMo source]
-  * [Install Dependencies]
+  * [Fork, clone, and checkout the PhysicsNeMo source](https://docs.nvidia.com/physicsnemo/latest/resources/customization_guide.html)
   * [Build PhysicsNeMo from source](https://github.com/NVIDIA/physicsnemo/issues)
 
 ### Submitting a change
