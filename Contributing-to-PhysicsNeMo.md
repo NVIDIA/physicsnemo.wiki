@@ -33,7 +33,7 @@ There are many ways to contribute to the PhysicsNeMo project, and we celebrate t
   * **Submitting Pull Requests**
     Fixing existing issues or implementing new features require changes to the codebase. We accept new code contributions via Github Pull Requests. The PR guide below contains resources for you to start submitting your changes to PyTorch.
   * **Advocate for PhysicsNeMo**
-    As a PhysicsNeMo user, you are already a valued member of our community. Using PhysicsNeMo in your projects, examples, demos, workshops, and blogs goes a long way in raising awareness for the community. Please reach out to `xxxx` for any support with sharing your work.
+    As a PhysicsNeMo user, you are already a valued member of our community. Using PhysicsNeMo in your projects, examples, demos, workshops, and blogs goes a long way in raising awareness for the community. Please reach out to us [here](https://github.com/NVIDIA/physicsnemo/discussions/categories/show-and-tell) for any support with sharing your work.
 
 ## Getting Started with Documentation changes
 
@@ -68,5 +68,5 @@ While you can use any tool you want to work on a PR (including AI coding tools, 
   * [Pre Commit Checks](https://github.com/NVIDIA/physicsnemo-curator/tree/main/examples)
   * [Create a Pull Request](https://github.com/NVIDIA/physicsnemo-curator/tree/main/examples)
   * [Typical Pull Request Workflow](https://github.com/NVIDIA/physicsnemo-curator/tree/main/examples)
-  * [Getting Help as a Contributor]
+  * [Getting Help as a Contributor](https://github.com/NVIDIA/physicsnemo/discussions/categories/contributors)
 
