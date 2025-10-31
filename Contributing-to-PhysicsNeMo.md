@@ -51,25 +51,24 @@ While you can use any tool you want to work on a PR (including AI coding tools, 
 
 ### Familiarize yourself with the codebase
 
-  * [[Core Frontend Onboarding]
-  * [[Codebase structure]
-  * [[Developer docs and notes]
-  * [[Workflow docs and notes]
+  * [Core Frontend Onboarding]
+  * [Codebase structure]
+  * [Developer docs and notes]
+  * [Workflow docs and notes]
+
 ### Setup the developer environment
 
-  * [[Install Prerequisites]
-  * [[Fork, clone, and checkout the PhysicsNeMo source]
-  * [[Install Dependencies]
-  * [[Build PhysicsNeMo from source]
+  * [Install Prerequisites]
+  * [Fork, clone, and checkout the PhysicsNeMo source]
+  * [Install Dependencies]
+  * [Build PhysicsNeMo from source](https://github.com/NVIDIA/physicsnemo/issues)
 
 ### Submitting a change
 
-
-  * [[Finding Or Reporting Issues]
-  * [[How to propose feature changes]
-  * [[Pre Commit Checks]
-  * [[Create a Pull Request]
-  * [[Typical Pull Request Workflow]
-
-  * [[Getting Help as a Contributor]
+  * [Finding Or Reporting Issues](https://github.com/NVIDIA/physicsnemo/issues)
+  * [How to propose feature changes](https://github.com/NVIDIA/physicsnemo/issues)
+  * [Pre Commit Checks](https://github.com/NVIDIA/physicsnemo-curator/tree/main/examples)
+  * [Create a Pull Request](https://github.com/NVIDIA/physicsnemo-curator/tree/main/examples)
+  * [Typical Pull Request Workflow](https://github.com/NVIDIA/physicsnemo-curator/tree/main/examples)
+  * [Getting Help as a Contributor]
 
