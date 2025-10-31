@@ -1,4 +1,5 @@
 Thank you for considering contributing to PhysicsNeMo. By contributing to PhysicsNeMo, you are now part of the Nvidia developer community!
+
 The contribution process for PhysicsNeMo is similar to most open source projects, involving a collaborative open conversation between the core developers and the broader community.
 
 ## Table of Contents
