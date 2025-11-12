@@ -53,10 +53,9 @@ While you can use any tool you want to work on a PR (including AI coding tools, 
 
 ### Familiarize yourself with the codebase
 
-  * [Core Frontend Onboarding]
-  * [Codebase structure]
-  * [Developer docs and notes]
-  * [Workflow docs and notes]
+  * [Codebase structure - Coming soon!] 
+  * [Developer environment](https://docs.nvidia.com/physicsnemo/latest/resources/customization_guide.html)
+  * [Developing training pipelines](https://docs.nvidia.com/physicsnemo/latest/user-guide/simple_training_example.html)
 
 ### Setup the developer environment
 
